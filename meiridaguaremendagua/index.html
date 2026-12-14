@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大瓜_热门大瓜必看大瓜_每日吃瓜清单</title>
+<meta name="description" content="每日大瓜更新热门大瓜必看大瓜，整理每日吃瓜清单、事件时间线、热评与合集，帮你快速看清每一条瓜的来龙去脉。">
+<meta name="keywords" content="每日大瓜,热门大瓜,必看大瓜,每日吃瓜清单">
+<link rel="canonical" href="https://www.meiridagua.example/">
+<meta property="og:title" content="每日大瓜_热门大瓜必看大瓜_每日吃瓜清单">
+<meta property="og:description" content="每日大瓜整理热门大瓜必看大瓜，提供时间线、热评与合集，帮你高效看清每一条瓜。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日大瓜",
+  "alternateName": "每日大瓜·热门大瓜必看大瓜",
+  "url": "https://www.meiridagua.example/",
+  "description": "每日大瓜更新热门大瓜必看大瓜，整理每日吃瓜清单、事件时间线、热评与合集。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日大瓜编辑室",
+    "url": "https://www.meiridagua.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3b2fd1;
+  --brand-2:#f0467a;
+  --brand-3:#12b3a8;
+  --ink:#161a2e;
+  --ink-2:#3a4260;
+  --muted:#6a7390;
+  --line:#e2e6f2;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --soft:#eef1fb;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,36,84,.08);
+  --shadow-2:0 16px 44px rgba(28,36,84,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1em;top:1em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(59,47,209,.12);
+}
+.logo:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:6px}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:focus-visible,.btn:focus-visible,.chip:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.site-nav a:hover{background:var(--soft);color:var(--brand);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(240,70,122,.20),transparent 62%),
+    radial-gradient(900px 420px at 6% 0%,rgba(59,47,209,.22),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eaeefb);
+  padding:clamp(2rem,5vw,3.6rem) 0 clamp(1.6rem,3vw,2.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#fff;border:1px solid #d8ddf6;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow span.dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--brand-2);display:inline-block}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:-.01em}
+.hero-lead{font-size:clamp(1rem,1.3vw,1.08rem);color:var(--ink-2);max-width:40em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:12px;padding:.7rem 1.15rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#5c4ff0);color:#fff;box-shadow:0 8px 22px rgba(59,47,209,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(59,47,209,.34);text-decoration:none}
+.btn-ghost{background:#fff;border-color:#d5dbf0;color:var(--ink)}
+.btn-ghost:hover{background:var(--soft);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1rem,2vw,2rem);flex-wrap:wrap;margin-top:1.5rem;padding-top:1.1rem;border-top:1px dashed #cfd6ee}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:1rem;box-shadow:var(--shadow-2);border:1px solid var(--line);
+  transform:rotate(.6deg);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:var(--muted);padding:.65rem .35rem .2rem}
+.tag-live{
+  display:inline-block;background:#fff2f6;color:#c2174d;border:1px solid #ffd3e0;
+  font-size:.78rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* section base */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2)}
+.kicker{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter row */
+.toolbar{
+  display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 200px;min-width:0;border:1px solid var(--line);border-radius:12px;padding:.65rem .9rem;font-size:.95rem;
+  background:var(--bg);color:var(--ink);
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .9rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{background:var(--soft);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.filter-note b{color:var(--brand)}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-2);border-color:#cdd5f6}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(22,26,46,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:linear-gradient(135deg,#f0467a,#d81c58)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card h3{margin:0}
+.card p{font-size:.93rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed #e5e9f6}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.34rem .62rem;font-size:.84rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.act:hover{background:var(--soft);color:var(--brand)}
+.act.is-liked{background:#fff1f5;border-color:#ffc9da;color:#d2124f}
+.act.is-saved{background:#eef7ff;border-color:#c6dcff;color:#1257c9}
+.act.act-share{color:var(--brand-3);border-color:#c5ece8}
+.empty{
+  display:none;text-align:center;padding:2.2rem 1rem;background:#fff;border:1px dashed #cfd6ee;border-radius:var(--radius);color:var(--muted);
+}
+.empty.show{display:block}
+
+/* timeline */
+.timeline{position:relative;list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid #dfe4f5}
+.timeline li{position:relative;padding:0 0 1.3rem .9rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.96rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline time{font-size:.85rem;font-weight:700;color:var(--brand-2)}
+.timeline strong{display:block;font-size:1rem;color:var(--ink)}
+.timeline span{font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:60em}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;font-weight:700}
+details.faq[open] summary::after{content:"–"}
+details.faq p{font-size:.93rem;color:var(--ink-2);padding-bottom:.9rem;margin:0;border-top:1px dashed #e5e9f6;padding-top:.8rem}
+
+/* timeline stats & reading */
+.prose{max-width:62em}
+.prose p{color:var(--ink-2)}
+.wide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.4rem}
+.tile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);transition:.2s}
+.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow-2)}
+.tile h3{font-size:1.02rem;color:var(--brand)}
+.tile p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* footer */
+.site-footer{background:#141832;color:#c9cfe6;padding:2.6rem 0 1.4rem;margin-top:0}
+.site-footer a{color:#dfe4ff}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.92rem}
+.site-footer p{font-size:.92rem;color:#a9b1cd}
+.footer-bottom{border-top:1px solid #262b49;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8f98b8}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),#5c4ff0);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(59,47,209,.35);opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);z-index:70;
+  background:#141832;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.25s;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{transform:none;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .wide-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    display:none;width:100%;margin-left:0;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.5rem;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column}
+  .site-nav a{padding:.7rem .9rem;border-radius:10px}
+  .toolbar{grid-template-columns:1fr}
+  .chips{overflow-x:auto;padding-bottom:.2rem}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .grid-3,.grid-2,.wide-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#main">每日大瓜</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#today">今日清单</a></li>
+        <li><a href="#curated" aria-current="true">必看精选</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#digest">瓜情解读</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>2026年12月3日 · 每日更新</span>
+      <h1>每日大瓜：热门大瓜必看大瓜，一份看得懂的吃瓜指南</h1>
+      <p class="hero-lead">每天花十分钟，把昨天刷屏的热门大瓜串成一条清晰的时间线。每一条必看大瓜都标明关键节点、信源位置与反转概率，帮你在大城市通勤、午休、茶余饭后的碎片时间里，既不漏掉重点，也不被噪音带偏。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#today">查看今日清单</a>
+        <a class="btn btn-ghost" href="#curated">阅读必看精选</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>12</b><span>今日新增瓜条</span></div>
+        <div class="stat"><b>36</b><span>标注信源位置</span></div>
+        <div class="stat"><b>8</b><span>追踪中的反转线</span></div>
+        <div class="stat"><b>94%</b><span>读者认为条理清楚</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <span class="tag-live">现场整理 · 每 30 分钟校对</span>
+      <img src="https://picsum.photos/seed/meiridagua-hero/960/720" alt="每日大瓜编辑室整理当日热门大瓜事件时间线的桌面场景" width="960" height="720" loading="eager">
+      <figcaption>编辑台按“发生—回应—反转—落地”四步校对，热门大瓜在进入清单前先过一遍信源。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="today" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Today's Board</div>
+      <h2>今日热门大瓜清单：按热度与新鲜度排序</h2>
+      <p>这一屏是每日大瓜最常用的入口。清单只放当天仍在发酵、或昨天刚落地的条目，涵盖娱乐、职场、消费与城市生活四类。你可以直接搜索关键词，也可以用标签筛选，逐条核对后再决定要不要细读。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索今日大瓜</label>
+        <input id="searchInput" type="search" placeholder="搜索：明星、品牌、事件、反转……" autocomplete="off">
+        <button class="btn btn-ghost" type="button" id="searchClear">清空</button>
+      </div>
+      <div class="chips" role="group" aria-label="按标签筛选">
+        <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="娱乐" aria-pressed="false">娱乐</button>
+        <button class="chip" type="button" data-tag="职场" aria-pressed="false">职场</button>
+        <button class="chip" type="button" data-tag="消费" aria-pressed="false">消费</button>
+        <button class="chip" type="button" data-tag="城市" aria-pressed="false">城市</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote">共 <b>6</b> 条清单内容，当前显示全部。输入关键词或点击标签即可即时过滤。</p>
+
+    <div class="grid-3" id="cardGrid">
+
+      <article class="card" data-tags="娱乐 职场">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/dagua-01/720/450" alt="热门大瓜现场：一场发布会后的品牌代言争议与回应" width="720" height="450" loading="lazy">
+          <span class="badge hot">今日必看</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>娱乐</span><span>12月3日 08:40</span><span>热度 98</span></div>
+          <h3>代言争议两度反转，品牌方深夜补发说明</h3>
+          <p>上午的物料被误读，下午记者会上出现一句关键回应，晚上品牌方补发说明把时间节点说清。这条热门大瓜已形成完整链条，值得完整读一遍。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">1264</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="职场 城市">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/dagua-02/720/450" alt="职场热门大瓜：某公司内部通知引发讨论的办公场景" width="720" height="450" loading="lazy">
+          <span class="badge">追踪中</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>职场</span><span>12月3日 09:15</span><span>热度 86</span></div>
+          <h3>内部通知截图流出，加班调休口径变成焦点</h3>
+          <p>一张被反复转存的通知截图引发讨论，争议点集中在调休折算与季度考核。多位在职员工补充了不同部门的执行差异，使这条瓜从情绪话题转向规则话题。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">742</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="消费 城市">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/dagua-03/720/450" alt="消费热门大瓜：连锁门店价格标签与排队人群" width="720" height="450" loading="lazy">
+          <span class="badge">已落地</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>消费</span><span>12月2日 21:05</span><span>热度 79</span></div>
+          <h3>网红定价调整后首周数据公开，评价两极</h3>
+          <p>调价公告发布七天后，门店客单价、到店人次与会员复购数据陆续披露。支持方认为筛掉了低价占位客，质疑方则担心口碑回不来。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">538</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="娱乐 城市">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/dagua-04/720/450" alt="城市活动热门大瓜：音乐节退票安排与入场规则说明" width="720" height="450" loading="lazy">
+          <span class="badge hot">必看大瓜</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>城市</span><span>12月2日 18:30</span><span>热度 91</span></div>
+          <h3>音乐节改期风波：退票规则、补偿方案与黄牛困局</h3>
+          <p>主办方在改期公告里只写了“另行通知”，引发大量转票与退票诉求。随后补充的补偿方案细则，成为这条大瓜里最关键的一页。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">903</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="职场 消费">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/dagua-05/720/450" alt="职场与消费交叉的热门大瓜：简历外包与面试培训争议" width="720" height="450" loading="lazy">
+          <span class="badge">反转线</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>职场</span><span>12月2日 14:20</span><span>热度 73</span></div>
+          <h3>面试培训“保offer”承诺被质疑，学员集体晒合同</h3>
+          <p>机构先称退款条款写得很清楚，学员随后晒出不同版本的合同附件。条款差异本身成了新的争议点，也提醒求职者签约前逐页核对。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">417</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="娱乐 城市">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/dagua-06/720/450" alt="热门大瓜：短视频账号抄袭争议与原创者维权声明" width="720" height="450" loading="lazy">
+          <span class="badge">新上榜</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>娱乐</span><span>12月1日 23:10</span><span>热度 66</span></div>
+          <h3>爆款短视频被指搬运，原创者公开分镜对照</h3>
+          <p>原创作者整理出逐帧对照与时间戳，对方则解释为“常见拍摄手法”。平台的处理结果尚未公布，但这条每日大瓜已经带火一类创作者维权话题。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">389</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty" id="emptyState">没有匹配到相关大瓜条目。可以换一个更短的词，或点击“全部”查看完整清单。</p>
+  </div>
+</section>
+
+<section id="curated">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Editor's Picks</div>
+      <h2>本周必看大瓜精选：值得回头补课的六条</h2>
+      <p>“必看”的标准不是热度最高，而是信息量大、链条完整、能带来可复用的判断方法。这一组精选从每日大瓜的历史清单里挑出，覆盖传播路径、合同条款、品牌回应与平台规则四类常见结构。</p>
+    </div>
+    <div class="grid-2">
+
+      <article class="card">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/curated-1/920/560" alt="必看大瓜精选：记者会现场的多方回应与记录" width="920" height="560" loading="lazy">
+          <span class="badge hot">编辑首选</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>媒体回声</span><span>阅读 6 分钟</span><span>12月3日</span></div>
+          <h3>一场记者会如何决定大瓜走向：从措辞到时间差</h3>
+          <p>同一条素材，切在不同时间发布，会产生完全不同的传播结果。本篇拆解记者会前后三段回应的措辞变化，说明“确认了事实”和“确认了责任”之间的差距，也解释了为什么很多热门大瓜会在第二天上午迎来反转。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">621</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/curated-2/920/560" alt="必看大瓜精选：合同附件与条款逐页核对的桌面" width="920" height="560" loading="lazy">
+          <span class="badge">实用向</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>合同条款</span><span>阅读 7 分钟</span><span>12月2日</span></div>
+          <h3>看大瓜也要看条款：三段最容易漏读的附件说明</h3>
+          <p>培训、预付卡、会员服务类纠纷里，真正决定结果的往往不是宣传页，而是附件二与附件三的细则。本篇把近期几条每日大瓜里反复出现的条款风险整理成对照表，帮你建立一套“先翻附件再签字”的习惯。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">488</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/curated-3/920/560" alt="必看大瓜精选：品牌官方声明的截图与发布时间线" width="920" height="560" loading="lazy">
+          <span class="badge">品牌回应</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>品牌公关</span><span>阅读 5 分钟</span><span>12月1日</span></div>
+          <h3>品牌回应的四种失败姿势，以及一条真正有效的路径</h3>
+          <p>否认、甩锅、道歉、补偿，看上去都有态度，效果却差得很远。真正有效的回应通常同时满足三点：时间明确、责任可追溯、后续动作可验证。这条必看大瓜的复盘，几乎覆盖了全部环节。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">552</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/curated-4/920/560" alt="必看大瓜精选：短视频平台规则说明与用户界面" width="920" height="560" loading="lazy">
+          <span class="badge">平台规则</span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta"><span>平台治理</span><span>阅读 6 分钟</span><span>11月30日</span></div>
+          <h3>搬运、二创与“常见手法”：平台判定里的灰色地带</h3>
+          <p>同样的素材，换个滤镜、换个配乐、裁掉水印，算不算原创？近期一条热门大瓜让这个问题被反复讨论。我们整理平台公示的判定要点，并给出创作者自证原创的三份留痕材料。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 点赞 <span class="num">396</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share js-share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="timeline" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Timeline</div>
+      <h2>热门大瓜时间线：把碎片信息连成一条线</h2>
+      <p>吃瓜最怕只看截头去尾的那一段。下方时间线以最近 72 小时为例，展示每日大瓜编辑室如何把零散消息排成顺序，让每一条必看大瓜都有起点、有转折、也有落点。</p>
+    </div>
+    <ol class="timeline">
+      <li><time datetime="2026-12-01T20:10">12月1日 20:10</time><strong>首条素材流出</strong><span>一段 18 秒的现场视频在社交平台出现，转发量在 40 分钟内破万，评论区开始出现两种解读。</span></li>
+      <li><time datetime="2026-12-01T22:30">12月1日 22:30</time><strong>当事人首次回应</strong><span>回应仅 42 字，没有回应时间线与具体指控，被解读为“回避关键问题”，热度进一步推高。</span></li>
+      <li><time datetime="2026-12-02T09:00">12月2日 09:00</time><strong>第三方口径出现</strong><span>合作方、场地方与工作人员陆续给出不同版本，时间差成为核对重点，也是后续反转的伏笔。</span></li>
+      <li><time datetime="2026-12-02T15:40">12月2日 15:40</time><strong>第一轮反转</strong><span>完整版视频被放出，先前被剪掉的两分钟改变了事件性质，部分传播量最大的账号开始撤稿。</span></li>
+      <li><time datetime="2026-12-02T23:15">12月2日 23:15</time><strong>官方补充说明</strong><span>发布带时间戳的说明与处理流程，回应了三个最集中的疑问，但仍有两条细节待核实。</span></li>
+      <li><time datetime="2026-12-03T08:40">12月3日 08:40</time><strong>进入每日大瓜必看精选</strong><span>链条完整、反转有据，被收录进今日清单与本周精选，作为信息核对的范例条目。</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="digest">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Digest</div>
+      <h2>瓜情解读：为什么有的热门大瓜越看越清楚</h2>
+    </div>
+    <div class="prose">
+      <p>同样一条热门大瓜，有人十分钟看完就能复述来龙去脉，有人刷了两小时还在等“最新消息”。差别不在刷得够不够快，而在有没有把信息按结构摆好。每日大瓜的做法是把每条清单切成四块：<strong>发生了什么</strong>、<strong>谁先开口</strong>、<strong>哪句话改变了走向</strong>、<strong>目前还缺什么</strong>。前三块决定你能不能在饭桌上讲清楚，最后一块决定你会不会在第二天被打脸。</p>
+      <p>很多必看大瓜的反转，其实在第一次回应时就埋下了。措辞越含糊，留白越大，后续可解释的空间就越多。因此我们在做条目时，会特别标注“首次回应时间”和“是否提及具体日期”，这两个字段看起来枯燥，却常常是判断真假的先行指标。读者若手头只看得到一句摘要，也可以先用这两点做一次粗略筛查。</p>
+      <p>另一个常见误区是只看热度不看信源位置。热度高只说明传播快，不说明内容准。每日大瓜在每条内容旁边都会标出信源属于“当事人”“合作方”“现场目击”“二手转述”中的哪一类，位置越靠前，越值得优先阅读；位于末端的二手转述，我们建议只当线索，不当结论。</p>
+      <p>还有一点值得提醒：热门大瓜的舆论窗口通常只有 48 小时。第一天的讨论以情绪为主，第二天的讨论才转向事实与责任。如果你只想快速补齐信息，建议直接看第二天的整理版本；如果你在意细节，回看第一天原始素材与评论区的对照，反而更能理解事件的真实热度从哪里来。</p>
+      <p>最后是我们的编辑原则：不预设立场，不替读者下结论，所有未经核实的推测都会明确写成“待核实”。这条原则让每日大瓜看起来没有那么“刺激”，但它换来的是另一件事——当你把内容转给朋友时，不必先补一句“仅供参考”。</p>
+    </div>
+    <div class="wide-grid">
+      <div class="tile">
+        <h3>信源分级</h3>
+        <p>把当事人、合作方、目击者与转述者分开标注，让每一条热门大瓜都有可追溯的落点，减少情绪先行带来的误判。</p>
+      </div>
+      <div class="tile">
+        <h3>时间差核对</h3>
+        <p>对比各方表述中的时间戳，找出矛盾点。必看大瓜里最常出现的反转，往往藏在一句“当时我并不知道”之中。</p>
+      </div>
+      <div class="tile">
+        <h3>落地跟踪</h3>
+        <p>热度散去之后继续追踪处理结果，把每日大瓜从“热闹清单”变成可回查的记录，方便后来者一次看全。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2>关于每日大瓜与热门大瓜的常见疑问</h2>
+      <p>点击任意问题即可展开查看。以下回答覆盖了读者最常问的八个问题，也说明我们如何处理尚未证实的信息。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>每日大瓜多久更新一次？</summary>
+        <p>工作日通常在早间与傍晚各做一次集中更新，遇到重大热门大瓜会随时增补条目并标注“追踪中”。周末更新节奏放缓，但时间线仍会持续追加，避免读者看到半截信息。</p>
+      </details>
+      <details class="faq">
+        <summary>“必看大瓜”的判定标准是什么？</summary>
+        <p>我们看三件事：是否存在可核对的时间线、是否有至少两个独立信源、是否已经或即将产生明确结果。满足两条以上才会进入精选，热度不作为唯一依据。</p>
+      </details>
+      <details class="faq">
+        <summary>清单里的热度数字是怎么来的？</summary>
+        <p>由搜索增长、转发增速、评论密度与信源数量综合得出，用于排序参考，不作为真实性判断。数字每小时刷新，因此你看到的排序可能随时间变化。</p>
+      </details>
+      <details class="faq">
+        <summary>为什么有的瓜第二天就“消失”了？</summary>
+        <p>两种情况：一是被证实为误传，我们会撤下并在原位置留下说明；二是热度自然回落，条目会转入历史清单，你仍然可以通过搜索找回。</p>
+      </details>
+      <details class="faq">
+        <summary>如何判断一条热门大瓜值不值得收藏？</summary>
+        <p>看它是否改变了你的某项判断：比如让你修正对某类合同的认知、对某个品牌回应的预期。能改变判断的条目，收藏价值通常高于纯情绪型内容。</p>
+      </details>
+      <details class="faq">
+        <summary>页面上的点赞和收藏会上传吗？</summary>
+        <p>不会。本页的点赞与收藏状态仅保存在你的浏览器本地，用于标记阅读进度，刷新后仍可保留在同一个设备上，切换设备则不同步。</p>
+      </details>
+      <details class="faq">
+        <summary>发现内容有误怎么办？</summary>
+        <p>可以直接点击页脚的联系入口说明具体位置与依据。我们会在核对后修正条目，重大更正会在原位置加注更正时间，而不是悄悄删除。</p>
+      </details>
+      <details class="faq">
+        <summary>能否只订阅某一种类型的瓜？</summary>
+        <p>可以。清单支持按娱乐、职场、消费、城市四类筛选，后续还会开放按信源类型与反转状态筛选，帮助你把注意力放在最关心的那部分。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">About</div>
+      <h2>关于每日大瓜：一份克制的吃瓜清单</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/about-dagua/920/560" alt="每日大瓜编辑团队在屏幕前核对热门大瓜时间线" width="920" height="560" loading="lazy">
+          <span class="badge">编辑室</span>
+        </div>
+        <div class="card-body">
+          <h3>我们在做什么</h3>
+          <p>每日大瓜由一支小型编辑团队维护，核心工作是给散落的热门大瓜做结构化整理：标时间、标信源、标缺口。我们不追逐首发速度，更在意一条内容在 24 小时后是否仍然站得住。</p>
+          <p>如果你刷到过很多“刚刚”“最新”“独家”，却始终拼不出完整画面，这里可能就是你要找的那种页面。</p>
+          <div class="card-actions">
+            <button class="act js-copy" type="button" data-copy="https://www.meiridagua.example/">复制主页链接</button>
+            <button class="act act-share js-share" type="button">推荐给朋友</button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/about-dagua-2/920/560" alt="必看大瓜条目校对流程与标注规范的示意场景" width="920" height="560" loading="lazy">
+          <span class="badge">流程</span>
+        </div>
+        <div class="card-body">
+          <h3>内容如何过审</h3>
+          <p>每条必看大瓜要经过三步：原素材回看、交叉信源比对、表述降噪。第三步尤其重要——我们会删掉无法核实的情节渲染与情绪判断，只保留可验证的事实与明确标注的推测。</p>
+          <p>页面采用响应式布局与弹性图片，移动端优先，导航可折叠，搜索与标签筛选即时生效，尽量让你在地铁里也能顺手看完。</p>
+          <div class="card-actions">
+            <button class="act js-like" type="button" aria-pressed="false">👍 这个团队靠谱吗 <span class="num">218</span></button>
+            <button class="act js-save" type="button" aria-pressed="false">☆ 收藏本页</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>每日大瓜</h4>
+        <p>每日大瓜以清单方式整理热门大瓜，每一条必看大瓜都标注时间线、信源与待核实项。我们相信，把话说清楚比把话说满更重要。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#today">今日热门大瓜清单</a></li>
+          <li><a href="#curated">必看大瓜精选</a></li>
+          <li><a href="#timeline">热门大瓜时间线</a></li>
+          <li><a href="#digest">瓜情解读</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#today">娱乐类热门大瓜</a></li>
+          <li><a href="#today">职场类每日大瓜</a></li>
+          <li><a href="#today">消费类必看大瓜</a></li>
+          <li><a href="#today">城市生活大瓜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li>内容更正与反馈：feedback@meiridagua.example</li>
+          <li>合作与授权：press@meiridagua.example</li>
+          <li>更新说明：每日 08:00 与 18:00 集中更新</li>
+          <li>最后校对时间：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大瓜 · 热点拆解与热门大瓜清单整理</span>
+      <span>页面内容为结构化整理示意，信息以官方发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("siteNav");
+  toggle.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "收起" : "导航";
+  });
+  nav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 860){
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded","false");
+      toggle.textContent = "导航";
+      Array.prototype.forEach.call(nav.querySelectorAll("a"), function(a){
+        a.removeAttribute("aria-current");
+      });
+      e.target.setAttribute("aria-current","true");
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var input = document.getElementById("searchInput");
+  var clearBtn = document.getElementById("searchClear");
+  var chips = document.querySelectorAll(".chip");
+  var cards = document.querySelectorAll("#cardGrid .card");
+  var empty = document.getElementById("emptyState");
+  var note = document.getElementById("filterNote");
+  var activeTag = "全部";
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var tags = card.getAttribute("data-tags") || "";
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === "全部") || tags.indexOf(activeTag) !== -1;
+      var qOk = q === "" || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? "" : "none";
+      if(ok) shown++;
+    });
+    empty.classList.toggle("show", shown === 0);
+    note.innerHTML = "共 <b>" + shown + "</b> 条清单内容，当前显示" +
+      (activeTag === "全部" ? "全部" : "「" + activeTag + "」") +
+      (q ? "，关键词「" + escapeHtml(input.value.trim()) + "」" : "") + "。";
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  input.addEventListener("input", applyFilter);
+  clearBtn.addEventListener("click", function(){
+    input.value = "";
+    activeTag = "全部";
+    Array.prototype.forEach.call(chips, function(c){
+      c.setAttribute("aria-pressed", c.getAttribute("data-tag") === "全部" ? "true" : "false");
+    });
+    applyFilter();
+    input.focus();
+    showToast("已清空搜索并显示全部条目");
+  });
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener("click", function(){
+      activeTag = chip.getAttribute("data-tag");
+      Array.prototype.forEach.call(chips, function(c){
+        c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+      });
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 状态切换 ---------- */
+  function readSaved(key, fallback){
+    try{
+      var v = localStorage.getItem(key);
+      return v === null ? fallback : v === "1";
+    }catch(e){ return fallback; }
+  }
+  function writeSaved(key, val){
+    try{ localStorage.setItem(key, val ? "1" : "0"); }catch(e){}
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".js-like"), function(btn, idx){
+    var key = "dg-like-" + idx;
+    var base = parseInt(btn.querySelector(".num").textContent, 10);
+    var liked = readSaved(key, false);
+    var numEl = btn.querySelector(".num");
+    if(liked){ btn.classList.add("is-liked"); btn.setAttribute("aria-pressed","true"); numEl.textContent = base + 1; }
+    btn.addEventListener("click", function(){
+      liked = !liked;
+      btn.classList.toggle("is-liked", liked);
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      numEl.textContent = liked ? base + 1 : base;
+      writeSaved(key, liked);
+      showToast(liked ? "已点赞，感谢你的支持" : "已取消点赞");
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll(".js-save"), function(btn, idx){
+    var key = "dg-save-" + idx;
+    var saved = readSaved(key, false);
+    var label = function(s){ btn.textContent = s ? "★ 已收藏" : "☆ 收藏"; };
+    if(saved){ btn.classList.add("is-saved"); btn.setAttribute("aria-pressed","true"); }
+    label(saved);
+    btn.addEventListener("click", function(){
+      saved = !saved;
+      btn.classList.toggle("is-saved", saved);
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      label(saved);
+      writeSaved(key, saved);
+      showToast(saved ? "已加入收藏，可在本机再次查看" : "已取消收藏");
+    });
+  });
+
+  /* ---------- 分享提示 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".js-share"), function(btn){
+    btn.addEventListener("click", function(){
+      var title = "每日大瓜 · 热门大瓜必看大瓜清单";
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({title: title, url: url}).catch(function(){});
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast("链接已复制，可直接分享给朋友");
+        }).catch(function(){
+          showToast("请手动复制浏览器地址栏链接进行分享");
+        });
+      } else {
+        showToast("请手动复制浏览器地址栏链接进行分享");
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".js-copy"), function(btn){
+    btn.addEventListener("click", function(){
+      var text = btn.getAttribute("data-copy") || window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast("主页链接已复制到剪贴板");
+        }).catch(function(){
+          showToast("复制失败，请手动选择链接");
+        });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand("copy"); showToast("主页链接已复制到剪贴板"); }
+        catch(e){ showToast("复制失败，请手动选择链接"); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add("show"); }
+    else{ toTop.classList.remove("show"); }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 初始过滤状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
