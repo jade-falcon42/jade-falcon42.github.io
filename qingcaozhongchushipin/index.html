@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草中出视频_原创短片制作平台_城市影像创作者_青草中出视频</title>
+<meta name="description" content="青草中出视频是专注城市与生活影像的原创短片制作平台，提供短片拍摄、后期调色、系列化栏目策划与创作者扶持，让每一次记录成为作品。">
+<meta name="keywords" content="青草中出视频,原创短片,短片制作,影像创作,城市影像">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9c7f;
+  --brand-3:#8fd3b6;
+  --ink:#152321;
+  --ink-2:#3b4f4a;
+  --muted:#6f8580;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --line:#dcebe6;
+  --warm:#e6a13c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,35,33,.08);
+  --shadow-lg:0 20px 50px rgba(21,35,33,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,247,.88);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--ink);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,92,.3);
+}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;align-items:center}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#e4f2ed;color:var(--brand);text-decoration:none;outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:42px;height:42px;border:1px solid var(--line);border-radius:11px;
+  background:var(--card);cursor:pointer;padding:0;
+}
+.nav-toggle span{
+  display:block;width:18px;height:2px;margin:4px auto;background:var(--ink-2);border-radius:2px;transition:.25s;
+}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.68rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.94rem;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,111,92,.28)}
+.btn-primary:hover{background:#195a4a;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:var(--brand);border-color:#b9dccf}
+.btn-ghost:hover{background:#e4f2ed;text-decoration:none}
+.btn-sm{padding:.42rem .9rem;font-size:.84rem}
+:focus-visible{outline:3px solid #7fc4ac;outline-offset:2px;border-radius:8px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:3.2rem 0 3.4rem}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(700px 340px at 12% 0%, #d8f2e9 0%, transparent 70%),
+    radial-gradient(600px 380px at 92% 20%, #e8f6ef 0%, transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#e2f3ec;color:var(--brand);font-weight:700;font-size:.8rem;
+  padding:.32rem .8rem;border-radius:999px;border:1px solid #c8e7db;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--warm);display:block}
+h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:.4px}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-2);font-size:1.06rem;margin:0 0 1.5rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem}
+.stat b{display:block;font-size:1.32rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+}
+.hero-badge b{font-size:.95rem;display:block;color:var(--ink)}
+.hero-badge span{font-size:.78rem;color:var(--muted)}
+.pulse{width:11px;height:11px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 0 rgba(47,156,127,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(47,156,127,0)}100%{box-shadow:0 0 0 0 rgba(47,156,127,0)}}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2rem);margin:.4rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.44rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:#9fcfbf;color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.48rem 1rem;font-size:.9rem;
+  background:var(--card);color:var(--ink);min-width:12rem;font-family:inherit;
+}
+.search-box input::placeholder{color:#9aada8}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.26s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bfe2d3}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-img{overflow:hidden;position:relative;background:#e7f2ee}
+.tag{
+  position:absolute;left:12px;top:12px;background:rgba(21,35,33,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;gap:.8rem;font-size:.78rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.act{
+  background:#f0f7f4;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .78rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:#9fcfbf;color:var(--brand);background:#e6f4ee}
+.act.liked{background:#fdeee0;border-color:#f0cfa5;color:#b8721a}
+.act.saved{background:#e4f2ed;border-color:#9fcfbf;color:var(--brand)}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem;background:var(--card);display:none;
+}
+
+/* about two col */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature-list{display:grid;gap:1rem;margin-top:1.2rem}
+.feature{
+  display:flex;gap:.9rem;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.95rem 1.05rem;transition:.22s;
+}
+.feature:hover{border-color:#b5dfcd;transform:translateX(4px)}
+.feature .ico{
+  flex:0 0 auto;width:38px;height:38px;border-radius:11px;background:#e4f2ed;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.92rem;
+}
+.feature h3{margin:0 0 .2rem;font-size:1rem}
+.feature p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* process timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:.24s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:2rem;font-weight:800;color:#d9ece5;line-height:1;display:block;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* story / quote */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;
+  transition:.24s;
+}
+.story:hover{border-color:#b5dfcd}
+.story .quote{font-size:1.02rem;color:var(--ink);margin:0 0 .8rem;font-weight:600}
+.story .author{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--muted)}
+.story .author img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:#a9d8c6;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 3rem 1rem 1.1rem;font-size:.98rem;
+  font-weight:700;cursor:pointer;position:relative;color:var(--ink);font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.2rem;font-weight:800;transition:.2s;
+}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* closing cta */
+.cta{
+  background:linear-gradient(135deg,#1f6f5c,#2f9c7f);
+  border-radius:24px;color:#fff;padding:2.6rem 2rem;text-align:center;position:relative;overflow:hidden;
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.4rem,3vw,2rem)}
+.cta p{margin:0 auto 1.4rem;max-width:38rem;color:#dff3ea}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:#eaf7f2}
+.cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+footer{background:#132a25;color:#c8ded7;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;color:#a5c1b9;margin:0 0 .8rem}
+footer a{color:#c8ded7;font-size:.88rem;display:block;padding:.15rem 0}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8faba3;
+}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:70;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 12px 26px rgba(31,111,92,.34);opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#195a4a;transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:90;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media img{aspect-ratio:16/9}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.8rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.2rem}
+  .nav-list a{padding:.7rem .8rem;border-radius:10px}
+  .split{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .steps{grid-template-columns:1fr}
+  .hero-badge{left:8px;bottom:10px}
+  .cta{padding:2rem 1.2rem;border-radius:18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">青</span>
+      <span>青草中出视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#works">精选影像</a></li>
+        <li><a href="#brand">关于平台</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#voice">创作者说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join" class="btn-primary btn-sm">投稿合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026 城市影像季 · 开放征稿</span>
+        <h1>青草中出视频：把城市日常拍成<em>值得重看的短片</em></h1>
+        <p class="lead">青草中出视频是一个面向城市与生活场景的原创短片领域。我们围绕街巷、通勤、手艺与四季变化，完成从选题、拍摄到调色、发行的全流程创作，让普通人的观察也能成为有分量的影像作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选短片</a>
+          <a class="btn btn-ghost" href="#join">提交你的选题</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>420+</b><span>已上线短片</span></div>
+          <div class="stat"><b>86</b><span>合作创作者</span></div>
+          <div class="stat"><b>18</b><span>覆盖城市</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1478116910953-4b3f6a6b6a35?auto=format&fit=crop&w=1000&q=70" alt="青草中出视频团队在城市街角进行手持跟拍，光线柔和，画面记录清晨行人与绿化带" loading="eager">
+        <div class="hero-badge">
+          <span class="pulse" aria-hidden="true"></span>
+          <div>
+            <b>本周更新 · 3 部</b>
+            <span>城市清晨系列持续更新中</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2>青草中出视频精选短片</h2>
+        <p>以下作品均由平台策划或签约创作者投稿完成，题材覆盖城市观察、手艺记录、生活方式与季节短片。点击标签筛选，或在搜索框中输入片名、城市与主题关键词进行查找。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市观察</button>
+        <button class="chip" data-filter="craft">手艺日常</button>
+        <button class="chip" data-filter="life">生活方式</button>
+        <button class="chip" data-filter="nature">自然四季</button>
+        <div class="search-box">
+          <label class="sr" for="searchInput">搜索短片</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、城市或主题…">
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="city" data-key="清晨六点的地铁口 上海 通勤 城市观察">
+          <div class="card-img">
+            <span class="tag">城市观察</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="清晨地铁口行人剪影，青草中出视频城市观察短片取景画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的地铁口</h3>
+            <p>用七分钟记录一座城市苏醒的前四十分钟：卷帘门、蒸汽、脚步声与被风掀起的广告布。</p>
+            <div class="meta"><span>12 分钟</span><span>上海</span><span>2026-11</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="128"><span aria-hidden="true">♡</span><span class="n">128</span></button>
+              <button class="act save"><span aria-hidden="true">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-key="修表铺的十分钟 成都 手艺 城市观察 手艺日常">
+          <div class="card-img">
+            <span class="tag">手艺日常</span>
+            <img src="https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=700&q=70" alt="老式修表铺台面上摊开的工具与放大镜，青草中出视频手艺记录短片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>修表铺的十分钟</h3>
+            <p>一位老师傅校准一枚旧表，镜头贴近手指与齿轮，记录手艺在慢节奏中的稳定与克制。</p>
+            <div class="meta"><span>9 分钟</span><span>成都</span><span>2026-10</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="96"><span aria-hidden="true">♡</span><span class="n">96</span></button>
+              <button class="act save"><span aria-hidden="true">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-key="一个人的周末厨房 杭州 生活方式 独居 城市观察">
+          <div class="card-img">
+            <span class="tag">生活方式</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="窗边餐桌上的简单家常菜与阳光，青草中出视频生活方式短片场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一个人的周末厨房</h3>
+            <p>不追求精致摆盘，只记录一顿饭从洗菜到收碗的真实节奏，以及与窗光共处的那半小时。</p>
+            <div class="meta"><span>11 分钟</span><span>杭州</span><span>2026-10</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="154"><span aria-hidden="true">♡</span><span class="n">154</span></button>
+              <button class="act save"><span aria-hidden="true">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-key="雨后绿地的声音 广州 四季 自然 城市观察">
+          <div class="card-img">
+            <span class="tag">自然四季</span>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="雨后城市公园里湿润的草地与树影，青草中出视频自然四季短片画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>雨后绿地的声音</h3>
+            <p>以同期声为主线索，收录一场小雨之后城市绿地的滴水、鸟鸣与远处车流。</p>
+            <div class="meta"><span>8 分钟</span><span>广州</span><span>2026-09</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="73"><span aria-hidden="true">♡</span><span class="n">73</span></button>
+              <button class="act save"><span aria-hidden="true">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-key="夜班公交的最后一排 武汉 通勤 城市观察">
+          <div class="card-img">
+            <span class="tag">城市观察</span>
+            <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=700&q=70" alt="夜间公交车窗外的城市灯光与座位剪影，青草中出视频城市夜景短片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夜班公交的最后一排</h3>
+            <p>十三个站点的安静观察，镜头固定在车厢尾部，让上下车的人自己讲完故事。</p>
+            <div class="meta"><span>14 分钟</span><span>武汉</span><span>2026-09</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="110"><span aria-hidden="true">♡</span><span class="n">110</span></button>
+              <button class="act save"><span aria-hidden="true">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-key="巷口纸灯笼 苏州 手作 手艺日常 城市观察">
+          <div class="card-img">
+            <span class="tag">手艺日常</span>
+            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=70" alt="手艺人用竹篾与纸材制作灯笼的双手特写，青草中出视频手作短片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>巷口纸灯笼</h3>
+            <p>跟拍一位手艺人完成灯笼骨架的全部步骤，用近景解释“绷面”这一动作的分寸感。</p>
+            <div class="meta"><span>10 分钟</span><span>苏州</span><span>2026-08</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="89"><span aria-hidden="true">♡</span><span class="n">89</span></button>
+              <button class="act save"><span aria-hidden="true">☆</span><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-note" id="emptyNote">没有找到匹配的短片，试试更换关键词，例如“城市”“手艺”或城市名。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="container split">
+      <div>
+        <span class="kicker">About Platform</span>
+        <h2>我们如何做青草中出视频</h2>
+        <p>青草中出视频以“轻设备、重观察”为制作原则。我们不追逐夸张的后期效果，而把时间放在前期勘景与人物沟通上，让短片的每一分钟都有明确的信息与情绪来源。平台长期招募城市影像方向的创作者，提供选题打磨、拍摄协助与后期支持。</p>
+        <p>栏目围绕四个固定方向展开：城市观察、手艺日常、生活方式、自然四季。每部短片在发布前都会经过内容审校与画面复核，确保叙述真实、节奏克制、观看体验舒适。</p>
+        <div class="feature-list">
+          <div class="feature">
+            <span class="ico" aria-hidden="true">01</span>
+            <div>
+              <h3>选题共创</h3>
+              <p>编辑与创作者共同拆解选题，判断可拍性与信息密度，避免空泛的表达。</p>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="ico" aria-hidden="true">02</span>
+            <div>
+              <h3>现场协助</h3>
+              <p>为首次拍摄的投稿者提供设备清单、收音方案与拍摄时段建议。</p>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="ico" aria-hidden="true">03</span>
+            <div>
+              <h3>后期与调色</h3>
+              <p>统一色彩基调与字幕规范，保证同一系列短片在视觉上保持连贯。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=70" alt="青草中出视频剪辑室内，创作者在显示器前校对画面与音轨" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2>从想法到成片的四个阶段</h2>
+        <p>青草中出视频的每部短片都遵循同一套流程，既保证交付质量，也让新加入的创作者快速理解平台的工作方式。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>勘景与记录</h3>
+          <p>确定拍摄地点与时间窗口，提前踩点，记录光线、环境音与人流变化，形成可执行的拍摄清单。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄与收音</h3>
+          <p>以手持与固定机位结合，优先保证现场同期声的干净度，减少后期补录带来的割裂感。</p>
+        </div>
+        <div class="step">
+          <h3>剪辑与调色</h3>
+          <p>围绕一条主线索压缩素材，控制单段镜头时长，统一色温与对比度，让整体观感稳定。</p>
+        </div>
+        <div class="step">
+          <h3>发布与回访</h3>
+          <p>成片上线后收集观看反馈，整理评论区的问题，作为下一部短片选题与拍摄方式的参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Creator Voice</span>
+        <h2>创作者说：关于青草中出视频</h2>
+        <p>来自不同城市、不同职业的创作者分享了他们参与平台项目时的真实感受与拍摄经验。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <p class="quote">“第一次拍夜班公交时我很紧张，但平台给的分镜建议很具体，最后成片比我想象中稳定得多。”</p>
+          <div class="author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="青草中出视频合作创作者林舟的头像照片" loading="lazy">
+            <span>林舟 · 武汉 · 城市观察方向</span>
+          </div>
+        </article>
+        <article class="story">
+          <p class="quote">“手艺类短片最难的是不打扰。编辑提醒我把机器放低、少说话，这个提醒改变了整部片子的气质。”</p>
+          <div class="author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="青草中出视频合作创作者陈朴的头像照片" loading="lazy">
+            <span>陈朴 · 成都 · 手艺日常方向</span>
+          </div>
+        </article>
+        <article class="story">
+          <p class="quote">“平台对画面复核很严格，字幕错一个字都要改。被改了三次之后，我反而更清楚自己的问题在哪。”</p>
+          <div class="author">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=120&q=70" alt="青草中出视频合作创作者周维的头像照片" loading="lazy">
+            <span>周维 · 杭州 · 生活方式方向</span>
+          </div>
+        </article>
+        <article class="story">
+          <p class="quote">“同期声让我重新理解影像。以前我只看画面，现在会先闭上眼睛听三十秒，再决定怎么拍。”</p>
+          <div class="author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="青草中出视频合作创作者何远的头像照片" loading="lazy">
+            <span>何远 · 广州 · 自然四季方向</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于青草中出视频的常见问题</h2>
+        <p>以下问答整理了投稿者最关心的制作周期、设备要求与内容规范。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿青草中出视频需要专业设备吗？</button>
+          <div class="faq-a">不需要。平台更看重观察角度与叙事结构。手机配合外接麦克风、简易稳定器即可完成大部分选题的拍摄，编辑会根据素材情况给出具体的补拍建议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一部短片的制作周期大概是多久？</button>
+          <div class="faq-a">从选题确认到成片上线，常规周期在二到四周之间。勘景与拍摄约一周，剪辑与调色约一周，内容复核与字幕校对约占三到五天。题材复杂或需要跨城拍摄时会相应延长。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">哪些题材更适合在平台发布？</button>
+          <div class="faq-a">城市观察、手艺日常、生活方式与自然四季是长期征集的方向。判断标准不是题材大小，而是是否具备明确的观察点、真实的现场细节，以及能否在十分钟左右完成一次完整的表达。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄中涉及路人肖像时需要注意什么？</button>
+          <div class="faq-a">以公共空间的环境记录为主，避免正面长时间特写。若人物是短片核心，需提前沟通拍摄意图并获得明确同意，平台在成片复核阶段也会检查相关素材的授权情况。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短片上线后还能修改吗？</button>
+          <div class="faq-a">在发布后七天内，如果发现字幕错误或音轨问题，可以向平台提交修订申请。涉及内容结构调整的修改需要重新走一遍复核流程，因此建议在剪辑阶段尽量一次到位。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <h2>把你的选题交给青草中出视频</h2>
+        <p>无论你手上已经有一段素材，还是只有一个还没拍出来的想法，都可以先发来一句简述。编辑会在三个工作日内给出可执行的方向建议。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="copyLink">复制投稿链接</button>
+          <a class="btn btn-ghost" href="#works">再看一组精选短片</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>青草中出视频</h4>
+        <p>专注城市与生活影像的原创短片领域，以轻设备、重观察的方式持续产出可被重看的作品。</p>
+      </div>
+      <div>
+        <h4>栏目方向</h4>
+        <a href="#works">城市观察</a>
+        <a href="#works">手艺日常</a>
+        <a href="#works">生活方式</a>
+        <a href="#works">自然四季</a>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <a href="#brand">关于平台</a>
+        <a href="#process">制作流程</a>
+        <a href="#voice">创作者说</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <a href="#join">提交选题</a>
+        <a href="#join">合作洽谈</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青草中出视频 · 原创影像内容支持</span>
+      <span>城市影像 · 短片刻度 · 长期更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var title = (card.querySelector('h3').textContent || '').toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || key.indexOf(q) > -1 || title.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      n.textContent = liked ? (base + 1) : base;
+      btn.querySelector('span[aria-hidden]').textContent = liked ? '♥' : '♡';
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('span:last-child').textContent = saved ? '已收藏' : '收藏';
+      btn.querySelector('span[aria-hidden]').textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('投稿链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('投稿链接：' + url);
+        });
+      } else {
+        showToast('投稿链接：' + url);
+      }
+    });
+  }
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "青草中出视频",
+  "alternateName": "青草中出视频原创短片平台",
+  "url": "https://www.qingcaozhongchu-shipin.example",
+  "logo": "https://www.qingcaozhongchu-shipin.example/logo.png",
+  "description": "青草中出视频是专注城市与生活影像的原创短片制作平台，提供短片拍摄、后期调色、系列栏目策划与创作者扶持。",
+  "foundingDate": "2021-05-20",
+  "areaServed": "中国",
+  "sameAs": [],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "投稿与合作",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "青草中出视频",
+  "url": "https://www.qingcaozhongchu-shipin.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qingcaozhongchu-shipin.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
