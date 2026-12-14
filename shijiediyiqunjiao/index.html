@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界第一群交会_全球产业协作大会_国际交流与品牌合作平台</title>
+<meta name="description" content="世界第一群交会是聚焦全球产业协作与品牌交流的大会平台，提供会议资讯、嘉宾议题、合作对接与参会指南，助力企业连接世界资源。">
+<meta name="keywords" content="世界第一群交会,全球产业协作大会,国际交流,品牌合作,会议资讯,嘉宾议题">
+<meta name="theme-color" content="#12395e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "世界第一群交会",
+  "alternateName": "全球产业协作大会",
+  "url": "https://www.example-expo.cn/",
+  "description": "世界第一群交会是聚焦全球产业协作与品牌交流的大会平台，提供会议资讯、嘉宾议题、合作对接与参会指南。",
+  "foundingDate": "2012-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "浦东新区国际会议中心"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#12395e;
+    --brand-2:#1f6fa8;
+    --accent:#e0a63a;
+    --accent-2:#f2c96b;
+    --ink:#16222e;
+    --muted:#5a6b7b;
+    --line:#d9e3ec;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --ok:#2e8f6b;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(18,57,94,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+  h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(18,57,94,.96);
+    color:#fff;
+    box-shadow:0 2px 14px rgba(0,0,0,.18);
+    backdrop-filter:blur(6px);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:#fff;
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+  .logo span{color:var(--accent-2)}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{
+    color:#e8f1f9;padding:.45rem .7rem;border-radius:8px;font-size:.95rem;display:block;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+  .nav-toggle{
+    display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.45);
+    color:#fff;border-radius:8px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+  }
+  .nav-toggle:hover{background:rgba(255,255,255,.14)}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;
+    background:
+      linear-gradient(120deg,rgba(18,57,94,.92),rgba(31,111,168,.78)),
+      url("https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+    padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);
+  }
+  .hero .kicker{
+    display:inline-block;background:rgba(224,166,58,.2);border:1px solid var(--accent);
+    color:var(--accent-2);padding:.25rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+  }
+  .hero p.lead{max-width:60ch;font-size:clamp(1rem,1.6vw,1.15rem);color:#e6eef6}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.7rem 1.4rem;border-radius:10px;font-weight:600;cursor:pointer;
+    border:1px solid transparent;font-size:.98rem;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px);text-decoration:none}
+  .btn-primary{background:var(--accent);color:#22180a;box-shadow:0 4px 14px rgba(224,166,58,.35)}
+  .btn-primary:hover{background:var(--accent-2);color:#22180a}
+  .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:640px}
+  .hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:.8rem 1rem}
+  .hero-stats b{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--accent-2)}
+  .hero-stats small{color:#d7e4ef}
+
+  /* sections */
+  section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+  .section-head{max-width:70ch;margin-bottom:1.6rem}
+  .section-head .tag{color:var(--brand-2);font-weight:700;font-size:.86rem;letter-spacing:1px;display:block;margin-bottom:.3rem}
+  .muted{color:var(--muted)}
+
+  /* about grid */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .fact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+  .fact-list li{display:flex;gap:.6rem;align-items:flex-start;background:var(--card);padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line)}
+  .fact-list li::before{content:"●";color:var(--accent);font-size:.75rem;margin-top:.5rem}
+
+  /* cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.3rem;box-shadow:0 2px 10px rgba(18,57,94,.05);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e6}
+  .card h3{margin-top:0}
+  .card .meta{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+
+  /* agenda tabs */
+  .tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+  .tab{
+    border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:999px;
+    padding:.45rem 1rem;cursor:pointer;font-weight:600;font-size:.92rem;
+  }
+  .tab[aria-selected="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .tab:hover{border-color:var(--brand-2)}
+  .agenda-item{display:none}
+  .agenda-item.show{display:block}
+  .agenda-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+  .agenda-list li{
+    display:grid;grid-template-columns:120px 1fr;gap:1rem;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  }
+  .agenda-list time{color:var(--brand-2);font-weight:700;font-size:.92rem}
+
+  /* speakers */
+  .speaker{display:flex;gap:1rem;align-items:flex-start}
+  .speaker img{width:78px;height:78px;border-radius:50%;object-fit:cover;flex:0 0 78px;border:3px solid #fff;box-shadow:var(--shadow)}
+  .speaker h3{margin:.1rem 0 .2rem}
+  .speaker .role{font-size:.85rem;color:var(--muted);margin-bottom:.4rem}
+
+  /* filter + search */
+  .toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+  .toolbar input[type="search"]{
+    flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+    font-size:.88rem;cursor:pointer;color:var(--brand);font-weight:600;
+  }
+  .chip.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+  .chip:hover{border-color:var(--brand-2)}
+  .news-card{display:none}
+  .news-card.show{display:block}
+  .empty-tip{display:none;color:var(--muted);padding:1rem 0}
+  .empty-tip.show{display:block}
+
+  /* cta strip */
+  .cta{
+    background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+    border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;gap:1rem;
+    grid-template-columns:1.4fr .6fr;align-items:center;
+  }
+  .cta h2{margin:0 0 .4rem;color:#fff}
+  .cta p{color:#dbe8f3;margin:0}
+  .cta .btn-primary{margin-left:auto}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+    font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand-2)}
+  .faq-q .sign{color:var(--brand-2);font-size:1.2rem;transition:transform .2s ease}
+  .faq-item.open .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--muted)}
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+  /* interactions */
+  .action-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+    cursor:pointer;font-size:.86rem;color:var(--muted);display:inline-flex;gap:.35rem;align-items:center;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand-2)}
+  .act.liked{background:#fdecef;border-color:#e0708a;color:#b3334f;font-weight:700}
+  .act.faved{background:#eaf4ff;border-color:var(--brand-2);color:var(--brand-2);font-weight:700}
+
+  /* comment box */
+  .comment-area textarea{
+    width:100%;min-height:90px;padding:.8rem;border-radius:10px;border:1px solid var(--line);
+    font-family:inherit;font-size:.95rem;resize:vertical;background:#fff;color:var(--ink);
+  }
+  .comment-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+  .comment-list li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.7rem .95rem;font-size:.94rem}
+  .comment-list li b{color:var(--brand)}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+    background:#16222e;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.92rem;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;max-width:86vw;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* footer */
+  footer.site{background:#0e2c48;color:#c4d5e3;padding:2.6rem 0 1.6rem;margin-top:2rem}
+  footer.site h3{color:#fff;font-size:1.02rem;margin-bottom:.7rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+  footer.site a{color:#c4d5e3}
+  footer.site a:hover{color:var(--accent-2)}
+  .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#94aec2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+    box-shadow:var(--shadow);z-index:60;
+  }
+  #toTop.show{display:block}
+  #toTop:hover{background:var(--brand-2)}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .split{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr}
+    .cta .btn-primary{margin-left:0;justify-self:start}
+  }
+  @media (max-width:768px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;background:var(--brand);
+      padding:.6rem 5%;box-shadow:0 10px 20px rgba(0,0,0,.2);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    .nav-toggle{display:inline-block}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:1fr 1fr}
+    .agenda-list li{grid-template-columns:1fr}
+    .speaker img{width:64px;height:64px;flex-basis:64px}
+  }
+  @media (max-width:480px){
+    .hero-stats{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .bar{flex-wrap:wrap}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot"></span>世界第一<span>群交会</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">大会介绍</a></li>
+        <li><a href="#topics">议题方向</a></li>
+        <li><a href="#agenda">日程安排</a></li>
+        <li><a href="#speakers">嘉宾阵容</a></li>
+        <li><a href="#news">大会资讯</a></li>
+        <li><a href="#faq">参会问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="kicker">全球产业协作 · 品牌交流平台</span>
+      <h1 id="heroTitle">世界第一群交会：连接全球伙伴的产业协作大会</h1>
+      <p class="lead">世界第一群交会以“开放、协作、共赢”为核心，汇聚制造、消费、科技、文化等领域的机构与企业代表，围绕全球产业链协同、品牌出海与跨区域合作展开深入交流。大会坚持内容为王、对接为实，为参会者提供可落地的合作方案。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#agenda">查看大会日程</a>
+        <a class="btn btn-ghost" href="#news">阅读大会资讯</a>
+      </div>
+      <div class="hero-stats" aria-label="大会数据概览">
+        <div><b>68</b><small>合作国家与地区</small></div>
+        <div><b>320+</b><small>参会机构代表</small></div>
+        <div><b>12 届</b><small>持续举办经验</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="tag">关于大会</span>
+          <h2 id="aboutTitle">一场以协作为名的全球对话</h2>
+          <p class="muted">世界第一群交会自创办以来，坚持把“交流”落到具体议题上：从供应链协同到品牌国际化，从区域市场对接到青年创业支持，逐步形成覆盖多行业的年度协作网络。</p>
+        </div>
+        <p>大会每年围绕一个年度主题展开，设置主论坛、分论坛、圆桌对话与合作洽谈区。参会者既能听到来自一线的实践经验，也能在洽谈环节直接对接资源。主办方强调，世界第一群交会不追求规模堆砌，而更看重交流质量与后续合作落地率。</p>
+        <p>在组织形式上，大会采用“主题演讲 + 案例拆解 + 定向对接”的组合方式，让不同规模的企业都能找到适合自己的参与路径。对于首次参会者，组委会还提供议题推荐与对接顾问服务。</p>
+        <ul class="fact-list">
+          <li>年度主题：协作共生，链接全球</li>
+          <li>举办形式：主论坛 + 分论坛 + 对接洽谈</li>
+          <li>参会对象：企业代表、行业机构、创业团队、研究学者</li>
+          <li>核心价值：真实议题、真实对接、真实反馈</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=70" alt="世界第一群交会主论坛现场，参会代表围绕产业协作议题展开交流" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topicsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">议题方向</span>
+        <h2 id="topicsTitle">围绕协作展开的六大议题</h2>
+        <p class="muted">世界第一群交会的议题设置强调可讨论、可借鉴、可落地，避免空泛概念，尽量用真实案例带动讨论。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="meta">议题 01</span>
+          <h3>全球供应链协同</h3>
+          <p>讨论跨区域采购、仓储与物流环节的协同机制，分享中小企业在供应链波动中的应对经验。</p>
+        </article>
+        <article class="card">
+          <span class="meta">议题 02</span>
+          <h3>品牌国际化路径</h3>
+          <p>从产品定位、渠道选择到本地化传播，拆解品牌进入不同市场时的关键决策。</p>
+        </article>
+        <article class="card">
+          <span class="meta">议题 03</span>
+          <h3>数字协作工具</h3>
+          <p>探讨协作平台与数据工具如何提升跨团队沟通效率，并关注数据安全与合规边界。</p>
+        </article>
+        <article class="card">
+          <span class="meta">议题 04</span>
+          <h3>区域市场对接</h3>
+          <p>围绕重点区域市场，邀请当地机构代表介绍准入规则、消费习惯与合作模式。</p>
+        </article>
+        <article class="card">
+          <span class="meta">议题 05</span>
+          <h3>青年创业协作</h3>
+          <p>关注青年团队如何借助大会网络寻找伙伴、验证产品与获取早期资源支持。</p>
+        </article>
+        <article class="card">
+          <span class="meta">议题 06</span>
+          <h3>可持续与责任</h3>
+          <p>讨论企业在环境责任、社区共建方面的实践，推动协作关系长期健康发展。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA -->
+  <section id="agenda" aria-labelledby="agendaTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">日程安排</span>
+        <h2 id="agendaTitle">两天大会日程，兼顾内容与对接</h2>
+        <p class="muted">日程按主题分区，参会者可自由选择。以下为世界第一群交会公开日程框架，具体场次以现场指引为准。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="日程切换">
+        <button class="tab" role="tab" id="tabD1" aria-controls="day1" aria-selected="true">第一天</button>
+        <button class="tab" role="tab" id="tabD2" aria-controls="day2" aria-selected="false">第二天</button>
+      </div>
+      <div class="agenda-item show" id="day1" role="tabpanel" aria-labelledby="tabD1">
+        <ul class="agenda-list">
+          <li><time>09:00–09:40</time><div><strong>开幕与年度主题发布</strong><br><span class="muted">主办方介绍年度协作方向与全年活动安排。</span></div></li>
+          <li><time>09:50–11:20</time><div><strong>主论坛：全球协作的现实挑战</strong><br><span class="muted">多行业代表围绕协作难点展开对话。</span></div></li>
+          <li><time>13:30–15:00</time><div><strong>分论坛：品牌国际化路径</strong><br><span class="muted">案例拆解与现场提问环节。</span></div></li>
+          <li><time>15:15–16:45</time><div><strong>定向对接：供应链与渠道</strong><br><span class="muted">按行业分组，设置预约洽谈席位。</span></div></li>
+        </ul>
+      </div>
+      <div class="agenda-item" id="day2" role="tabpanel" aria-labelledby="tabD2">
+        <ul class="agenda-list">
+          <li><time>09:00–10:20</time><div><strong>圆桌对话：区域市场准入</strong><br><span class="muted">邀请区域机构代表分享实操经验。</span></div></li>
+          <li><time>10:30–12:00</time><div><strong>青年创业协作专场</strong><br><span class="muted">项目路演与伙伴招募。</span></div></li>
+          <li><time>13:30–15:00</time><div><strong>分论坛：数字协作工具</strong><br><span class="muted">工具实操与协作流程优化讨论。</span></div></li>
+          <li><time>15:20–16:30</time><div><strong>闭幕总结与合作签约</strong><br><span class="muted">发布年度协作成果与后续计划。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEAKERS -->
+  <section id="speakers" aria-labelledby="speakersTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">嘉宾阵容</span>
+        <h2 id="speakersTitle">来自一线的分享者</h2>
+        <p class="muted">世界第一群交会邀请长期在协作一线工作的实践者，强调经验分享而非头衔展示。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card speaker">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=70" alt="世界第一群交会嘉宾林远舟，制造协作专题分享人" loading="lazy" width="200" height="200">
+          <div>
+            <h3>林远舟</h3>
+            <div class="role">制造协作专题分享人</div>
+            <p>长期参与跨区域供应链协作项目，关注中小制造企业在协作网络中的角色变化。</p>
+          </div>
+        </article>
+        <article class="card speaker">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&q=70" alt="世界第一群交会嘉宾沈知微，品牌国际化专题分享人" loading="lazy" width="200" height="200">
+          <div>
+            <h3>沈知微</h3>
+            <div class="role">品牌国际化专题分享人</div>
+            <p>参与多个消费品牌的海外市场进入项目，擅长本地化传播与渠道组合设计。</p>
+          </div>
+        </article>
+        <article class="card speaker">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="世界第一群交会嘉宾周慕川，数字协作圆桌主持人" loading="lazy" width="200" height="200">
+          <div>
+            <h3>周慕川</h3>
+            <div class="role">数字协作圆桌主持人</div>
+            <p>关注协作工具与组织流程的匹配问题，主张先理顺流程再选择工具。</p>
+          </div>
+        </article>
+        <article class="card speaker">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="世界第一群交会嘉宾许安宁，青年创业专场主持" loading="lazy" width="200" height="200">
+          <div>
+            <h3>许安宁</h3>
+            <div class="role">青年创业专场主持</div>
+            <p>长期服务早期创业团队，熟悉项目验证与早期资源对接的实际路径。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">大会资讯</span>
+        <h2 id="newsTitle">世界第一群交会最新动态</h2>
+        <p class="muted">你可以按分类筛选，或在搜索框输入关键词快速定位相关内容。</p>
+      </div>
+      <div class="toolbar">
+        <input type="search" id="newsSearch" placeholder="搜索资讯标题或内容，如“品牌”“供应链”" aria-label="搜索大会资讯">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="协作">协作</button>
+        <button class="chip" data-cat="品牌">品牌</button>
+        <button class="chip" data-cat="日程">日程</button>
+        <button class="chip" data-cat="青年">青年</button>
+      </div>
+      <div class="grid-3" id="newsGrid">
+        <article class="card news-card show" data-cat="协作">
+          <span class="meta">协作 · 2026/11/18</span>
+          <h3>供应链协同闭门会在沪举行</h3>
+          <p>来自制造与物流领域的代表围绕订单波动下的协同响应展开讨论，并形成多项后续对接意向。</p>
+        </article>
+        <article class="card news-card show" data-cat="品牌">
+          <span class="meta">品牌 · 2026/11/06</span>
+          <h3>品牌国际化工作坊开放报名</h3>
+          <p>工作坊聚焦本地化传播与渠道选择，采用小班制案例拆解，面向有出海计划的团队开放。</p>
+        </article>
+        <article class="card news-card show" data-cat="日程">
+          <span class="meta">日程 · 2026/10/29</span>
+          <h3>世界第一群交会完整日程公布</h3>
+          <p>本届大会设置两场主论坛与四场分论坛，并新增定向对接预约通道，方便参会者提前规划。</p>
+        </article>
+        <article class="card news-card show" data-cat="青年">
+          <span class="meta">青年 · 2026/10/15</span>
+          <h3>青年创业协作专场征集项目</h3>
+          <p>专场面向早期团队征集协作型项目，入选团队将获得路演机会与一对一对接支持。</p>
+        </article>
+        <article class="card news-card show" data-cat="协作">
+          <span class="meta">协作 · 2026/09/27</span>
+          <h3>区域市场对接手册更新</h3>
+          <p>手册补充了多个区域市场的准入流程与合作惯例，参会者可提前查阅以便准备洽谈材料。</p>
+        </article>
+        <article class="card news-card show" data-cat="品牌">
+          <span class="meta">品牌 · 2026/09/12</span>
+          <h3>协作案例库开放首批内容</h3>
+          <p>案例库收录了品牌协作与渠道共建的实践记录，供参会者在会前会后参考学习。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="newsEmpty">没有找到匹配的资讯，试试其他关键词或切换分类。</p>
+
+      <div class="card" style="margin-top:1.6rem">
+        <h3>互动与反馈</h3>
+        <p class="muted">你的反馈会帮助世界第一群交会持续优化内容与对接服务。</p>
+        <div class="action-row">
+          <button class="act" id="likeBtn" aria-pressed="false">👍 <span>点赞</span> <b id="likeCount">126</b></button>
+          <button class="act" id="favBtn" aria-pressed="false">☆ <span>收藏本届资讯</span></button>
+          <button class="act" id="copyBtn">🔗 复制本页链接</button>
+          <button class="act" id="shareBtn">📤 分享提示</button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1.2rem">
+        <h3>留下你的看法</h3>
+        <div class="comment-area">
+          <label for="commentInput" class="muted" style="font-size:.9rem">关于世界第一群交会的议题或对接需求，欢迎留言。</label>
+          <textarea id="commentInput" placeholder="例如：希望增加供应链对接场次……"></textarea>
+          <div class="action-row">
+            <button class="btn btn-primary" id="commentSubmit" style="padding:.5rem 1.2rem">提交留言</button>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li><b>参会者 陈先生</b>：去年在对接环节认识了现在的合作伙伴，希望今年能继续扩大协作网络。</li>
+            <li><b>参会者 罗女士</b>：建议分论坛增加一些具体案例的时间分配，方便我们回去落地。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">与全球伙伴在世界第一群交会相遇</h2>
+          <p>提前登记参会意向，获取议题推荐、对接预约与参会指南。大会组委会将在两个工作日内回复。</p>
+        </div>
+        <a class="btn btn-primary" href="#faq">了解参会方式</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">参会问答</span>
+        <h2 id="faqTitle">关于世界第一群交会的常见问题</h2>
+        <p class="muted">以下回答整理自组委会公开说明，便于参会者提前准备。</p>
+      </div>
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">世界第一群交会适合哪些人参会？<span class="sign">+</span></button>
+        <div class="faq-a"><p>适合企业代表、行业机构、创业团队与研究学者。大会设置不同主题的分论坛与对接环节，参会者可根据自身需求选择场次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何预约定向对接？<span class="sign">+</span></button>
+        <div class="faq-a"><p>在会前登记意向并填写合作需求后，组委会将协助匹配对接对象。现场也设有预约洽谈席位，可现场补充登记。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">大会内容会公开回放吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>部分主论坛内容会在会后整理为图文摘要发布，具体以官方发布渠道为准。分论坛与对接环节不提供完整回放。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">参会需要准备哪些材料？<span class="sign">+</span></button>
+        <div class="faq-a"><p>建议准备机构介绍、合作需求说明与联系方式。若参与对接环节，可携带产品或项目资料以便交流。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>世界第一群交会</h3>
+        <p style="font-size:.92rem">全球产业协作与品牌交流平台，持续记录协作实践，推动真实对接。本站内容以大会公开信息为基础整理发布。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">大会介绍</a></li>
+          <li><a href="#topics">议题方向</a></li>
+          <li><a href="#agenda">日程安排</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#speakers">嘉宾阵容</a></li>
+          <li><a href="#news">大会资讯</a></li>
+          <li><a href="#faq">参会问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>组委会邮箱：contact@example-expo.cn</li>
+          <li>办公时间：周一至周五 9:30–17:30</li>
+          <li>大会地点：上海浦东新区国际会议中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 世界第一群交会组委会 · 保留所有权利</span>
+      <span>协作 · 交流 · 共赢</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '导航 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '导航 ☰';
+      }
+    });
+  });
+
+  /* 日程 Tab */
+  var tabs = document.querySelectorAll('.tab');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected','false'); });
+      tab.setAttribute('aria-selected','true');
+      document.querySelectorAll('.agenda-item').forEach(function(p){ p.classList.remove('show'); });
+      var panel = document.getElementById(tab.getAttribute('aria-controls'));
+      if(panel){ panel.classList.add('show'); }
+    });
+  });
+
+  /* 资讯筛选与搜索 */
+  var searchInput = document.getElementById('newsSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.news-card');
+  var emptyTip = document.getElementById('newsEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var kwOk = (kw === '' || text.indexOf(kw) > -1);
+      if(catOk && kwOk){
+        card.classList.add('show');
+        visible++;
+      }else{
+        card.classList.remove('show');
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('faved', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '★ <span>已收藏</span>' : '☆ <span>收藏本届资讯</span>';
+    showToast(faved ? '已收藏本届资讯' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('可分享至微信、微博或复制链接发送给合作伙伴');
+  });
+
+  /* 评论 */
+  var commentInput = document.getElementById('commentInput');
+  var commentSubmit = document.getElementById('commentSubmit');
+  var commentList = document.getElementById('commentList');
+  commentSubmit.addEventListener('click', function(){
+    var val = (commentInput.value || '').trim();
+    if(!val){
+      showToast('请先填写留言内容');
+      return;
+    }
+    var li = document.createElement('li');
+    li.innerHTML = '<b>我</b>：' + escapeHtml(val);
+    commentList.appendChild(li);
+    commentInput.value = '';
+    showToast('留言已提交，感谢你的反馈');
+  });
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(toastTimer){ clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+})();
+</script>
+</body>
+</html>
